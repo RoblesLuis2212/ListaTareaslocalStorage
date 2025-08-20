@@ -3,7 +3,7 @@ import ItemTarea from "./ItemTarea";
 
 const ListaTareas = () => {
   return (
-    <ListGroup>
+    <ListGroup className="mt-2">
       <ItemTarea></ItemTarea>
     </ListGroup>
   );
