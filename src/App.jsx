@@ -1,9 +1,13 @@
 import Footer from "./components/Footer";
+import FormularioTareas from "./components/FormularioTareas";
 
 function App() {
   return (
     <>
-      <main></main>
+      <main className="container mt-2">
+        <h1 className="text-center">Lista de tareas</h1>
+        <FormularioTareas></FormularioTareas>
+      </main>
       <Footer></Footer>
     </>
   );
