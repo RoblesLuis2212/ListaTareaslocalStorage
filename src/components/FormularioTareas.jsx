@@ -47,7 +47,7 @@ const FormularioTareas = () => {
         </Form.Group>
         <Form.Text className="text-danger">{errors.tarea?.message}</Form.Text>
       </Form>
-      <ListaTareas></ListaTareas>
+      <ListaTareas tarea={tareas}></ListaTareas>
     </section>
   );
 };

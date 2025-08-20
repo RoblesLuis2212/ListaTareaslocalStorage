@@ -1,13 +1,14 @@
 import React from "react";
 import { ListGroupItem } from "react-bootstrap";
 import Button from "react-bootstrap/Button";
+import ListGroup from "react-bootstrap/ListGroup";
 
-const ItemTarea = () => {
+const ItemTarea = ({ tarea }) => {
   return (
-    <ListGroupItem className="d-flex justify-content-between">
-      Deberia ir a comprar pan
+    <ListGroup.Item className="d-flex justify-content-between mt-4">
+      {tarea}
       <Button variant="primary">X</Button>
-    </ListGroupItem>
+    </ListGroup.Item>
   );
 };
 
