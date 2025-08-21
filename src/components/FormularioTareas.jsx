@@ -26,6 +26,13 @@ const FormularioTareas = () => {
     reset();
   };
 
+  const borrarTarea = (nombreTarea) => {
+    const tareaFiltrada = tareas.filter(
+      (ItemTarea) => ItemTarea != nombreTarea
+    );
+    setTareas(tareaFiltrada);
+  };
+
   return (
     <section>
       <Form onSubmit={handleSubmit(postValidaciones)}>
@@ -51,7 +58,7 @@ const FormularioTareas = () => {
         </Form.Group>
         <Form.Text className="text-danger">{errors.tarea?.message}</Form.Text>
       </Form>
-      <ListaTareas tarea={tareas}></ListaTareas>
+      <ListaTareas tarea={tareas} borrarTarea={borrarTarea}></ListaTareas>
     </section>
   );
 };

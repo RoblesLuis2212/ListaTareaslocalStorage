@@ -5,7 +5,11 @@ const ListaTareas = (props) => {
   return (
     <ListGroup className="mt-2">
       {props.tarea.map((tarea, indice) => (
-        <ItemTarea key={indice} tarea={tarea}></ItemTarea>
+        <ItemTarea
+          key={indice}
+          tarea={tarea}
+          borrarTarea={props.borrarTarea}
+        ></ItemTarea>
       ))}
     </ListGroup>
   );
