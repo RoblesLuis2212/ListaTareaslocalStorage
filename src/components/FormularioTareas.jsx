@@ -2,7 +2,7 @@ import Form from "react-bootstrap/Form";
 import Button from "react-bootstrap/Button";
 import ListaTareas from "./ListaTareas";
 import { useForm } from "react-hook-form";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const FormularioTareas = () => {
   //Logica del componente
@@ -16,6 +16,10 @@ const FormularioTareas = () => {
   const tareasLocalStorage = JSON.parse(localStorage.getItem("TareaKey")) || [];
 
   const [tareas, setTareas] = useState(tareasLocalStorage);
+
+  useEffect(() => {
+    localStorage.setItem("TareaKey", JSON.stringify(tareas));
+  }, [tareas]);
 
   const postValidaciones = (data) => {
     setTareas([...tareas, data.tarea]);
